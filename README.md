@@ -17,9 +17,9 @@ View the dashboard on Tableau Public:
 ---
 
 ## 🎥 Video Walkthrough  
-A brief video explanation of the dashboard and analysis.
+A brief video explanation of the dashboard and analysis on Linkedin. 
 
-👉 *(Add link to YouTube / Google Drive / Loom)*
+👉 https://www.linkedin.com/posts/kok-thong-ong-71ab59221_im-excited-to-share-my-latest-analytics-activity-7399378286818144256-eulF?utm_source=share&utm_medium=member_desktop&rcm=ACoAADfgqcYBDQOSeGTrFPIssxbB10FGF-Q_5OI)
 
 ---
 
@@ -40,12 +40,6 @@ This dashboard highlights major hotel KPIs used in revenue management:
 
 ---
 
-## 📈 Dashboard Preview  
-*(Replace with your screenshot)*  
-![Dashboard Screenshot](dashboard_preview.png)
-
----
-
 ## 🛠 Tools & Techniques Used
 
 - **Tableau Desktop Public Edition**
@@ -58,17 +52,6 @@ This dashboard highlights major hotel KPIs used in revenue management:
 
 ---
 
-## 📂 Files Included in This Repository
-
-| File | Description |
-|------|-------------|
-| `HotelRevenueDashboard.twbx` | Full Tableau workbook |
-| `dashboard_preview.png` | Image snapshot of the dashboard |
-| `video_presentation.mov` or link | Recorded walkthrough |
-| `data/hotel_data.csv` | Kaggle sample dataset (if license allows) |
-| `insights.md` (optional) | Deeper written insights |
-
----
 
 ## 📚 Data Source  
 Dataset from Kaggle (publicly available).  
